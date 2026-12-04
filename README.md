@@ -11,7 +11,7 @@ Undergraduate Researcher at the Intelligent Embedded Systems Laboratory, INHA Un
 - **Tools:** Git, STM32CubeIDE, VS Code
 
 ## Projects
-My STM32 projects will be published here soon.
+- [STM32 Signal Generator](https://github.com/saidabilzade/stm32-signal-generator): STM32F446 function generator with DAC waveforms, button control and I2C LCD
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/saidabilzade) · ebilzade234@gmail.com
