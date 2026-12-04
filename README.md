@@ -2,7 +2,7 @@
 
 Electrical and Electronics Engineering student in the INHA University – Baku Engineering University dual degree program, focused on embedded systems and hardware design.
 
-Undergraduate Researcher at the Intelligent Embedded Systems Laboratory, INHA University.
+
 
 ## Skills
 - **Programming:** C, C++
