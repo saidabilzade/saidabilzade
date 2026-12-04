@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Said 👋
 
-<!--
-**saidabilzade/saidabilzade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical and Electronics Engineering student in the INHA University – Baku Engineering University dual degree program, focused on embedded systems and hardware design.
 
-Here are some ideas to get you started:
+Undergraduate Researcher at the Intelligent Embedded Systems Laboratory, INHA University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Programming:** C, C++
+- **Embedded:** STM32, ESP32, Arduino, Raspberry Pi, FreeRTOS, Embedded Linux
+- **Hardware:** PCB design (KiCad, Altium Designer), analog and digital circuits
+- **Tools:** Git, STM32CubeIDE, VS Code
+
+## Projects
+My STM32 projects will be published here soon.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/saidabilzade) · ebilzade234@gmail.com
